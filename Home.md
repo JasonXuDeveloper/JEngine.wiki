@@ -23,6 +23,8 @@
   * [ILRuntime文档](https://ourpalm.github.io/ILRuntime/public/v1/guide/tutorial.html)
 2. 框架功能
   * [JAction教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JAction教程)
+  * [JUI教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
+  * [JBehaviour教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JBehaviour教程)
 
 
 
