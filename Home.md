@@ -1,1 +1,44 @@
+欢迎来到JEngine的wiki！
+<br>
+[English](#Welcome)
+
+#### 开发环境
+
+- Unity版本：2019.3.13f1 （请使用该版本及以上）
+
+- .net环境： .net 2.0 standard
+
+- 开发系统：MacOS 10.15.5
+
+  > 100%支持Windows
+
+### 中文文档：
+1. 入门教程
+  * [开始使用](https://github.com/JasonXuDeveloper/JEngine/wiki/开始使用)
+  * [热更代码](https://github.com/JasonXuDeveloper/JEngine/wiki/热更代码)
+  * [代码绑定](https://github.com/JasonXuDeveloper/JEngine/wiki/代码绑定)
+  * [开发模式](https://github.com/JasonXuDeveloper/JEngine/wiki/开发模式)
+  * [温馨提示](https://github.com/JasonXuDeveloper/JEngine/wiki/温馨提示)
+  * [常见问题](https://github.com/JasonXuDeveloper/JEngine/wiki/常见问题)
+  * [ILRuntime文档](https://ourpalm.github.io/ILRuntime/public/v1/guide/tutorial.html)
+2. 框架功能
+
+
+
+
+<br><br>
+
+## Welcome
 Welcome to the JEngine wiki!
+
+#### Development Environment
+
+- Debuging Unity Engine Version: 2019.3.13f1 (Please use at least this version)
+
+- .net Environment: .net 2.0 standard
+
+- Operating System: MacOS 10.15.5
+
+  > Definityly supports windows
+
+### English Document:
