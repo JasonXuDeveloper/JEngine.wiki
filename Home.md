@@ -22,7 +22,7 @@
   * [常见问题](https://github.com/JasonXuDeveloper/JEngine/wiki/常见问题)
   * [ILRuntime文档](https://ourpalm.github.io/ILRuntime/public/v1/guide/tutorial.html)
 2. 框架功能
-
+  * [JAction教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JAction教程)
 
 
 
