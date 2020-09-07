@@ -84,7 +84,7 @@
    
    ```
 
-5. As you might see, in **Run** method, there is an assignment of **frame and frequency** variable, these variables controls **loop** method.
+5. 显而易见，在**Run**方法中，分配了**frame和frequency**数值，这两个数值影响**loop**方法。
 
-   - FrameMode: **bool**, when it is true, loop runs in **frames**; or loop runs in **milliseconds** 
-   - Frequency: **int**, it holds the **interval of frames or milliseconds** which calls loop method
+   - FrameMode: **bool**，如果为true，**帧循环**；反之，**毫秒循环** 
+   - Frequency: **int**，代表循环的**间隔时间**，代表毫秒或帧数
