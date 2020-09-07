@@ -288,37 +288,14 @@
 
    
 
-3. Controls the frequency of a loop: *(Only if you want to make your UI do something in loop)*
+3. 控制循环频率*(如果你想要UI循环更新的话)*
 
-   **JUI** inherits from **JUIBehaviour**, which can manage the mode and frequency of loop.
+   **JUI**继承自**JUIBehaviour**，可以控制循环模式和频率。
 
-   - **FrameMode** is a bool value which holds whether the loop runs in frames or in milliseconds
-   - **Frequency** is a int value which holds the interval of loops (in frame counts when **frame** is true or in milliseconds)
+   - **FrameMode**: **bool**，如果为true，帧循环；反之，毫秒循环
+   - **Frequency**: **int**，代表循环的间隔时间，代表毫秒或帧数
 
-4. How to bind my data to JUI
-
-   ```c#
-   public class MyData
-   {
-     public int a;//Normal data
-     public BindableProperty<int> b = new BindableProperty<int>(0);//Bindable data
-   }
-   ```
-
-5. How to get a BindableProperty's value and how to change it
-
-   ```c#
-   void MyMethod()
-   {
-     //To get a BindableProperty's value:
-     int newB = b;//Automatically convert from BindableProperty
-     
-     //To change a BindableProperty's value:
-     b.Value = 10;//Use fieldName.Value to change a value
-   }
-   ```
-
-6. How to Bind data into a JUI
+4. 如何绑定数据到JUI
 
    ```c#
    void MyJUIExample()
@@ -334,7 +311,7 @@
    }
    ```
 
-7. How to get UI components on JUI object
+5. 如何获得JUI组件上的其他UI组件
 
    ```c#
    JUI jui = GameObject.Find("Canvas/MyUIElement").AddComponent<JUI>();//Add JUI to an UI element
@@ -342,4 +319,4 @@
    //If you dont have this component on the element, JUI will automatically add one
    ```
 
-8. **IMPORTANT: IF YOU BIND A DATA TO JUI, LOOP WILL NOT BE CALLED; IF YOU CHOOSE TO LOOP JUI, BIND DATA WILL NOT BE CALLED**
+6. **重要：数据绑定和频率循环，只能二选一**
