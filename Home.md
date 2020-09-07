@@ -25,6 +25,7 @@
   * [JAction教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JAction教程)
   * [JUI教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
   * [JBehaviour教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JBehaviour教程)
+  * [JResource教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JResource教程)
 
 
 
