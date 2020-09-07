@@ -30,6 +30,7 @@
   * [JSaver教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JSaver教程)
   * 对象池教程（还在写）
   * [Redis可视化管理](https://github.com/JasonXuDeveloper/Unity-GUI-Redis)
+  * [ILRuntime适配器生成](https://github.com/JasonXuDeveloper/JEngine/wiki/ILRuntime适配器生成)
 
 
 <br><br>
