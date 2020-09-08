@@ -88,3 +88,5 @@
 
    - FrameMode: **bool**，如果为true，**帧循环**；反之，**毫秒循环** 
    - Frequency: **int**，代表循环的**间隔时间**，代表毫秒或帧数
+
+> 下一篇，[UI解决方案JUI教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
