@@ -54,3 +54,5 @@ JResource.LoadResAsync<TextAsset>("Text.txt",(txt)=>
 	Log.Print("Get Resource with Async method: " + txt.text);
 });
 ```
+
+> 下一篇，[队列解决方案JAction教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JAction教程)
