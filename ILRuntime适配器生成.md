@@ -6,9 +6,9 @@
 
 1. 在Unity顶部，选择JEngine/ILRuntime/Adapter Generator
 
-2. 会弹出面板，输入想给适配器分配的命名空间，以及相应的Unity主工程，需要生成适配器的类名
-  ![img](https://s1.ax1x.com/2020/09/07/wueWwQ.jpg)
+2. 会弹出面板，输入想给适配器分配的命名空间，所在程序名，需要生成适配器的类名
+  ![img](https://s1.ax1x.com/2020/09/08/wQsadK.png)
 
 3. 点击生成，会自动创建
 
-4. **恭喜！成功使用！**（记得第四步，让JAction执行）
+4. **恭喜！成功使用！**
