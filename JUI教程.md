@@ -320,3 +320,6 @@
    ```
 
 6. **重要：数据绑定和频率循环，只能二选一**
+
+
+> 下一篇，[可绑定数据教程](https://github.com/JasonXuDeveloper/JEngine/wiki/可绑定数据)
