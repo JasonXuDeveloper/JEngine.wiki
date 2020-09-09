@@ -2,7 +2,7 @@
 <br>
 [English](#Welcome)
 
-#### 开发环境
+### 开发环境
 
 - Unity版本：2019.3.13f1 （请使用该版本及以上）
 
@@ -44,7 +44,7 @@
 ## Welcome
 Welcome to the JEngine wiki!
 
-#### Development Environment
+### Development Environment
 
 - Debuging Unity Engine Version: 2019.3.13f1 (Please use at least this version)
 
