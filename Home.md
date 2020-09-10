@@ -38,6 +38,7 @@
 ### 由衷感谢
 
 - Ekson（经济支持）
+- 程序-华仔（赞助）
 
 <br><br>
 
@@ -60,3 +61,4 @@ Welcome to the JEngine wiki!
 ### Sincerely Appreciated
 
 - Ekson (Sponsorship)
+- 程序-华仔 (Sponsorship)
