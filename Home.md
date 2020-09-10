@@ -40,6 +40,12 @@
 - Ekson（经济支持）
 - 程序-华仔（赞助）
 
+
+### 通知
+- JEngine作者将于2020年9月19日直播
+
+![mindmap](https://s1.ax1x.com/2020/09/10/wJqNt0.png)
+
 <br><br>
 
 ## Welcome
