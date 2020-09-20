@@ -39,6 +39,7 @@
 
 - Ekson（赞助）
 - 程序-华仔（赞助）
+- 默默的奶爸（赞助+宣传推广）
 - 马三（赞助）
 
 
@@ -69,3 +70,5 @@ Welcome to the JEngine wiki!
 
 - Ekson (Sponsorship)
 - 程序-华仔 (Sponsorship)
+- 默默的奶爸 (Sponsorship + Promote)
+- 马三 (Sponsorship)
