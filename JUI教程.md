@@ -54,7 +54,7 @@
 1. 在您的热更工程里，引入以下命名空间
 
    ```c#
-   using JEngine.UI;
+   using JEngine.Core;
    ```
 
 2. 用**AddComponent<T>**方法创建JUI
