@@ -17,7 +17,7 @@
    Add import at the top:
 
    ```c#
-   using JEngine.LifeCycle;
+   using JEngine.Core;
    ```
 
 2. 继承**JBehaviour**
