@@ -44,7 +44,6 @@
    ```c#
    using System;
    using JEngine.Core;
-   using JEngine.LifeCycle;
    
    namespace JEngine.Examples
    {
