@@ -29,8 +29,10 @@
   * [资源加载JResource教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JResource教程)
   * [队列解决方案JAction教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JAction教程)
   * [数据持久化JSaver教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JSaver教程)
+  * [多语言本地化Localization教程](https://github.com/JasonXuDeveloper/JEngine/wiki/多语言本地化Localization教程)
   * 对象池教程（还在写）
   * [ILRuntime适配器生成](https://github.com/JasonXuDeveloper/JEngine/wiki/ILRuntime适配器生成)
+  * [Proto转CS生成](https://github.com/JasonXuDeveloper/JEngine/wiki/Proto转CS生成)
 3. 额外插件
   * **Redis可视化管理**，在根目录/Packages/UnityPlugins/Redis.unitypackage
   * [Redis可视化管理使用教程](https://github.com/JasonXuDeveloper/Unity-GUI-Redis)
@@ -43,11 +45,6 @@
 - 默默的奶爸（赞助+宣传推广）
 - 马三（赞助）
 
-
-### 通知
-- JEngine作者将于2020年9月19日直播
-
-![mindmap](https://s1.ax1x.com/2020/09/10/wJqNt0.png)
 
 <br><br>
 
