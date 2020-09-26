@@ -147,3 +147,5 @@
      }
    }
    ```
+
+> 下一篇，[多语言本地化Localization教程](https://github.com/JasonXuDeveloper/JEngine/wiki/Localization教程)
