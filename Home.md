@@ -29,7 +29,7 @@
   * [资源加载JResource教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JResource教程)
   * [队列解决方案JAction教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JAction教程)
   * [数据持久化JSaver教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JSaver教程)
-  * [多语言本地化Localization教程](https://github.com/JasonXuDeveloper/JEngine/wiki/多语言本地化Localization教程)
+  * [多语言本地化Localization教程](https://github.com/JasonXuDeveloper/JEngine/wiki/Localization教程)
   * 对象池教程（还在写）
   * [ILRuntime适配器生成](https://github.com/JasonXuDeveloper/JEngine/wiki/ILRuntime适配器生成)
   * [Proto转CS生成](https://github.com/JasonXuDeveloper/JEngine/wiki/Proto转CS生成)
