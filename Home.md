@@ -15,6 +15,7 @@
 ### 中文文档：
 1. 入门教程
   * [开始使用](https://github.com/JasonXuDeveloper/JEngine/wiki/开始使用)
+  * [目录结构](https://github.com/JasonXuDeveloper/JEngine/wiki/目录结构)
   * [热更代码](https://github.com/JasonXuDeveloper/JEngine/wiki/热更代码)
   * [代码绑定](https://github.com/JasonXuDeveloper/JEngine/wiki/代码绑定)
   * [开发模式](https://github.com/JasonXuDeveloper/JEngine/wiki/开发模式)
