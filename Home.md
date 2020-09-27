@@ -12,6 +12,15 @@
 
   > 100%支持Windows
 
+### 如何更新
+> 更新的方法有2种，建议第一种
+1. 
+  - 双击使用项目目录/Packages/Core.unitypackage，导入Unity内资源
+  - 覆盖更新UnityProject/HotUpdateScripts/JEngine和UnityProject/HotUpdateScripts/Examples目录
+2.
+  - 覆盖更新UnityProject/Assets/Dependencies，UnityProject/Assets/Scripts/Init.cs，UnityProject/Assets/Scripts/InitILrt.cs，Init场景，手动对比HotUpdateResources的差异
+  - 覆盖更新UnityProject/HotUpdateScripts/JEngine和UnityProject/HotUpdateScripts/Examples目录
+
 ### 中文文档：
 1. 入门教程
   * [开始使用](https://github.com/JasonXuDeveloper/JEngine/wiki/开始使用)
