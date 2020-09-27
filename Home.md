@@ -53,6 +53,7 @@
 - 程序-华仔（赞助）
 - 默默的奶爸（赞助+宣传推广）
 - 马三（赞助）
+- L-Fone（赞助）
 
 
 <br><br>
@@ -79,3 +80,4 @@ Welcome to the JEngine wiki!
 - 程序-华仔 (Sponsorship)
 - 默默的奶爸 (Sponsorship + Promote)
 - 马三 (Sponsorship)
+- L-Fone (Sponsorship)
