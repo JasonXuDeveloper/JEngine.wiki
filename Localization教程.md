@@ -51,4 +51,4 @@
 
    打开HotUpdateResources/TextAsset/Localization.csv即可
 
-> 下一篇，[数据持久化JSaver教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JSaver教程)
+> 下一篇，[内存加密结构教程](https://github.com/JasonXuDeveloper/JEngine/wiki/内存加密结构)
