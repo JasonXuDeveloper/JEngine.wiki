@@ -14,10 +14,10 @@
 
 ### 如何更新
 > 更新的方法有2种，建议第一种
-1. 
+#### 方法一
   - 双击使用项目目录/Packages/Core.unitypackage，导入Unity内资源
   - 覆盖更新UnityProject/HotUpdateScripts/JEngine和UnityProject/HotUpdateScripts/Examples目录
-2.
+#### 方法二 
   - 覆盖更新UnityProject/Assets/Dependencies，UnityProject/Assets/Scripts/Init.cs，UnityProject/Assets/Scripts/InitILrt.cs，Init场景，手动对比HotUpdateResources的差异
   - 覆盖更新UnityProject/HotUpdateScripts/JEngine和UnityProject/HotUpdateScripts/Examples目录
 
