@@ -21,5 +21,4 @@
 * [ILRuntime适配器生成](https://github.com/JasonXuDeveloper/JEngine/wiki/ILRuntime适配器生成)
 * [Proto转CS生成](https://github.com/JasonXuDeveloper/JEngine/wiki/Proto转CS生成)
 #### 额外插件
-* **Redis可视化管理**，在根目录/Packages/UnityPlugins/Redis.unitypackage
 * [Redis可视化管理使用教程](https://github.com/JasonXuDeveloper/Unity-GUI-Redis)
