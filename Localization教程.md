@@ -43,11 +43,11 @@
    Localization.ChangeLanguage("en-us");
    ```
 
-4. Text绑定多语言
+## Text绑定多语言
 
    给GameObject添加LocalizedText，输入key即可
 
-5. 配置多语言
+## 配置多语言
 
    打开HotUpdateResources/TextAsset/Localization.csv即可
 
