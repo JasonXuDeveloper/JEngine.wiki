@@ -11,4 +11,9 @@
 
 3. 点击生成，会自动创建
 
-4. **恭喜！成功使用！**
+4. 在Unity工程，Scripts/InitILrt.cs里，加入适配器注册
+```c#
+appdomain.RegisterCrossBindingAdaptor(new 你的适配器类());
+```
+
+5. **恭喜！成功使用！**
