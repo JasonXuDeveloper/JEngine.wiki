@@ -46,7 +46,11 @@
   ```
 
 - ```c#
-  ExecuteAsync(Action callback = null, bool onMainThread = false)
+  ExecuteAsync(bool onMainThread = false)
+  ```
+
+- ```c#
+  ExecuteAsyncParallel(Action callback = null, bool onMainThread = false)
   ```
 
 - ```c#
@@ -59,6 +63,10 @@
 
 - ```c#
   Reset(bool force)
+  ```
+
+- ```c#
+  Dispose()
   ```
 
 
