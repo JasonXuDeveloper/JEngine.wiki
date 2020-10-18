@@ -24,6 +24,10 @@
   - 覆盖更新UnityProject/Assets/Dependencies，UnityProject/Assets/Scripts/Init.cs，UnityProject/Assets/Scripts/InitILrt.cs，Init场景，手动对比HotUpdateResources的差异
   - 覆盖更新UnityProject/HotUpdateScripts/JEngine和UnityProject/HotUpdateScripts/Examples目录
 
+> 注意，覆盖更新热更工程后，需要重新添加JEngine目录的文件至解决方案
+
+![notice](https://s1.ax1x.com/2020/10/18/0jZToR.png)
+
 ### 中文文档：
 1. 入门教程
   * [开始使用](https://github.com/JasonXuDeveloper/JEngine/wiki/开始使用)
