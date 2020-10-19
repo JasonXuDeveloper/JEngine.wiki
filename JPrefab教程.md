@@ -50,10 +50,8 @@
   public List<GameObject> InstantiatedGameObjects; //全部被生成到场景中的游戏对象
   ```
 
-- ```c#
-  /*
-  * 生成预制体
-  */
+- 生成预制体
+  ```c#
   public GameObject Instantiate(string name = "")
   public GameObject Instantiate(Transform parent, string name = "")
   public GameObject Instantiate(Transform parent, bool instantiateInWorldSpace, string name = "")
