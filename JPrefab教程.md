@@ -21,30 +21,39 @@
 - ```c#
   public JPrefab(string path) //从热更资源里读取prefab
   ```
+
 - ```c#
   public bool Loaded; //Prefab是否加载（如果有错误，这里也会是加载）
   ```
+
 - ```c#
   public bool Error; //加载时是否有错
   ```
+
 - ```c#
   public string ErrorMessage; //错误时的错误信息
   ```
+
 - ```c#
   public float Progress; //加载prefab的进度
   ```
+
 - ```c#
   public LoadState State; //加载prefab的状态
   ```
+
 - ```c#
   public GameObject Instance; //Prefab游戏对象（这个并不在场景中，也没被生成）
   ```
+
 - ```c#
   public List<GameObject> InstantiatedGameObjects; //全部被生成到场景中的游戏对象
   ```
-- 
-  ```c#
-  //生成预制体
+
+- ```c#
+  /*
+  * 生成预制体
+  */
   public GameObject Instantiate(string name = "")
   public GameObject Instantiate(Transform parent, string name = "")
   public GameObject Instantiate(Transform parent, bool instantiateInWorldSpace, string name = "")
