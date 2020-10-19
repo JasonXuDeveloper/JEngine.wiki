@@ -47,6 +47,7 @@
   * [数据持久化JSaver教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JSaver教程)
   * [多语言本地化Localization教程](https://github.com/JasonXuDeveloper/JEngine/wiki/Localization教程)
   * [内存加密结构教程](https://github.com/JasonXuDeveloper/JEngine/wiki/内存加密结构)
+  * [热更预制体解决方案教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JPrefab教程)
   * 对象池教程（还在写）
   * [ILRuntime适配器生成](https://github.com/JasonXuDeveloper/JEngine/wiki/ILRuntime适配器生成)
   * [Proto转CS生成](https://github.com/JasonXuDeveloper/JEngine/wiki/Proto转CS生成)
