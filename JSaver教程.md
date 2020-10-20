@@ -15,51 +15,63 @@
 ### APIs
 
 - ```c#
-  SaveAsString<T>(T val, string dataName, string encryptKey)
+  string SaveAsString<T>(string dataName, T val, string encryptKey)
   ```
 
 - ```c#
-  SaveAsJSON<T>(T val, string dataName, string encryptKey)
+  string SaveAsJSON<T>(string dataName, T val, string encryptKey)
   ```
 
 - ```c#
-  GetString(string dataName, string encryptKey)
+  byte[] SaveAsProtobufBytes<T>(string dataName, T val) 
   ```
 
 - ```c#
-  GetInt(string dataName, string encryptKey)
+  string GetString(string dataName, string encryptKey)
   ```
 
 - ```c#
-  GetShort(string dataName, string encryptKey)
+  int GetInt(string dataName, string encryptKey)
   ```
 
 - ```c#
-  GetLong(string dataName, string encryptKey)
+  short GetShort(string dataName, string encryptKey)
   ```
 
 - ```c#
-  GetDecimal(string dataName, string encryptKey)
+  long GetLong(string dataName, string encryptKey)
   ```
 
 - ```c#
-  GetDouble(string dataName, string encryptKey)
+  decimal GetDecimal(string dataName, string encryptKey)
   ```
 
 - ```c#
-  GetFloat(string dataName, string encryptKey)
+  double GetDouble(string dataName, string encryptKey)
   ```
 
 - ```c#
-  GetBool(string dataName, string encryptKey)
+  float GetFloat(string dataName, string encryptKey)
   ```
 
 - ```c#
-  GetObject<T>(string dataName, string encryptKey)
+  bool GetBool(string dataName, string encryptKey)
   ```
 
 - ```c#
-  HasData(string dataName)
+  T GetObject<T>(string dataName, string encryptKey)
+  ```
+
+- ```c#
+  T GetObjectFromJSON<T>(string dataName, string encryptKey)
+  ```
+
+- ```c#
+  T GetObjectFromProtobuf<T>(string dataName, string encryptKey)
+  ```
+
+- ```c#
+  bool HasData(string dataName)
   ```
 
 - ```c#
