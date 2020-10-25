@@ -91,34 +91,34 @@
 ```c#
 var go = new UnityEngine.GameObject("Test");
 
-            //创建实例
-            JBehaviourExample jb1 = JBehaviour.CreateOn<JBehaviourExample>(go, false);
-            JBehaviourExample jb2 = JBehaviour.CreateOn<JBehaviourExample>(go, false);
+//创建实例
+JBehaviourExample jb1 = JBehaviour.CreateOn<JBehaviourExample>(go, false);
+JBehaviourExample jb2 = JBehaviour.CreateOn<JBehaviourExample>(go, false);
 
-            //创建后有唯一实例ID
-            Log.Print($"jb1: {jb1.InstanceID}");
-            Log.Print($"jb2: {jb2.InstanceID}");
+//创建后有唯一实例ID
+Log.Print($"jb1: {jb1.InstanceID}");
+Log.Print($"jb2: {jb2.InstanceID}");
 
 
-            //通过实例ID获取
-            JBehaviourExample getJb1 = JBehaviour.GetJBehaviour<JBehaviourExample>(jb1.InstanceID);
-            Log.Print($"jb1 == getJb1 is {jb1 == getJb1}");
+//通过实例ID获取
+JBehaviourExample getJb1 = JBehaviour.GetJBehaviour<JBehaviourExample>(jb1.InstanceID);
+Log.Print($"jb1 == getJb1 is {jb1 == getJb1}");
 
-            //通过GameObject获取第一个挂在上面的JBehaviour
-            JBehaviourExample getJb1GO = JBehaviour.GetJBehaviour<JBehaviourExample>(go);
-            Log.Print($"jb1 == getJb1GO is {jb1 == getJb1GO}");
+//通过GameObject获取第一个挂在上面的JBehaviour
+JBehaviourExample getJb1GO = JBehaviour.GetJBehaviour<JBehaviourExample>(go);
+Log.Print($"jb1 == getJb1GO is {jb1 == getJb1GO}");
 
-            //获取某GameObject上全部挂着的JBehaviour
-            JBehaviourExample[] allJbsOnGO =
-                JBehaviour.GetJBehaviours<JBehaviourExample>(go);
+//获取某GameObject上全部挂着的JBehaviour
+JBehaviourExample[] allJbsOnGO =
+  JBehaviour.GetJBehaviours<JBehaviourExample>(go);
 
-            var allJbsIds = from jb in allJbsOnGO select jb.InstanceID;
+var allJbsIds = from jb in allJbsOnGO select jb.InstanceID;
 
-            Log.Print($"Test go has {allJbsOnGO.Length} JBehaviours, " +
-                $"which are {string.Join(",", allJbsIds)}");
+Log.Print($"Test go has {allJbsOnGO.Length} JBehaviours, " +
+          $"which are {string.Join(",", allJbsIds)}");
 
-            //删除JBehvaiour
-            JBehaviour.RemoveJBehaviour(jb1);
+//删除JBehvaiour
+JBehaviour.RemoveJBehaviour(jb1);
 ```
 
 > 下一篇，[UI解决方案JUI教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
