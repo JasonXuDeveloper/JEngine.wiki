@@ -57,7 +57,7 @@
    using JEngine.Core;
    ```
 
-2. 用**JUI.CreateOn(GameObject gameObject)**方法创建JUI
+2. 用```JUI.CreateOn(GameObject gameObject)```方法创建JUI
 
    ```c#
    //Here it is an example of adding JUI
