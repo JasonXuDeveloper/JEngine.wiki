@@ -87,7 +87,61 @@
    - FrameMode: **bool**，如果为true，**帧循环**；反之，**毫秒循环** 
    - Frequency: **int**，代表循环的**间隔时间**，代表毫秒或帧数
 
+### 其他接口
+
+  ```c#
+/// <summary>
+/// Total time that this JBehaviour has run
+/// 该JBehaviour运行总时长
+/// </summary>
+public float TotalTime = 0;
+
+/// <summary>
+/// Loop counts
+/// 循环次数
+/// </summary>
+public long LoopCounts = 0;
+
+/// <summary>
+/// Time scale
+/// 时间倍速
+/// </summary>
+public float TimeScale = 1;
+
+/// <summary>
+/// Hides the UI gameObject
+/// 隐藏UI对象
+/// </summary>
+public JBehaviour Hide()
+
+  /// <summary>
+  /// Shows the UI gameObject
+  /// 显示UI对象
+  /// </summary>
+  public JBehaviour Show()
+
+  /// <summary>
+  /// Pause the loop
+  /// 暂停循环
+  /// </summary>
+  public JBehaviour Pause()
+
+  /// <summary>
+  /// Resume the loop
+  /// 恢复循环
+  /// </summary>
+  public JBehaviour Resume()
+
+  /// <summary>
+  /// Activate the JBehaviour
+  /// 激活
+  /// </summary>
+  /// <returns></returns>
+  public JBehaviour Activate()
+  ```
+
 ### 实例化
+
   - 创建实例（3种方法）
     1. 直接在编辑器内使用ClassBind挂载脚本[参考这里](https://github.com/JasonXuDeveloper/JEngine/wiki/代码绑定)
     2. 使用JBehaviour的创造方法```JBehaviour.CreateOn<T>(GameObject gameObject, bool activeAfter = true) where T : JBehaviour```
@@ -99,6 +153,7 @@
   - 删除实例
     ```RemoveJBehaviour(JBehaviour jBehaviour)```
   - Demo示范
+
 ```c#
 var go = new UnityEngine.GameObject("Test");
 
@@ -132,4 +187,4 @@ Log.Print($"Test go has {allJbsOnGO.Length} JBehaviours, " +
 JBehaviour.RemoveJBehaviour(jb1);
 ```
 
-> 下一篇，[UI解决方案JUI教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
+> 下一篇，[UI解决方案JUI教程](
