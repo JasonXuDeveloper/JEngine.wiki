@@ -1,6 +1,6 @@
 ## JBehaviour
 
-> JEngine现已支持基于MonoBehaviour，却**更强大**的基类
+> JEngine~~现已支持基于MonoBehaviour，却**更强大**的基类~~已经制作了比使用MonoBehaviour更优化性能的基类
 >
 > 为什么使用JBehaviour？
 >
@@ -11,10 +11,9 @@
 <img src="https://s1.ax1x.com/2020/07/19/URW5mn.png" alt="JBehaviour" style="zoom:50%;" />
 
 
+### 继承使用
 
 1. 在您的热更工程里，引入以下命名空间：
-
-   Add import at the top:
 
    ```c#
    using JEngine.Core;
@@ -87,5 +86,39 @@
 
    - FrameMode: **bool**，如果为true，**帧循环**；反之，**毫秒循环** 
    - Frequency: **int**，代表循环的**间隔时间**，代表毫秒或帧数
+
+### 实例化
+```c#
+var go = new UnityEngine.GameObject("Test");
+
+            //创建实例
+            JBehaviourExample jb1 = JBehaviour.CreateOn<JBehaviourExample>(go, false);
+            JBehaviourExample jb2 = JBehaviour.CreateOn<JBehaviourExample>(go, false);
+
+            //创建后有唯一实例ID
+            Log.Print($"jb1: {jb1.InstanceID}");
+            Log.Print($"jb2: {jb2.InstanceID}");
+
+
+            //通过实例ID获取
+            JBehaviourExample getJb1 = JBehaviour.GetJBehaviour<JBehaviourExample>(jb1.InstanceID);
+            Log.Print($"jb1 == getJb1 is {jb1 == getJb1}");
+
+            //通过GameObject获取第一个挂在上面的JBehaviour
+            JBehaviourExample getJb1GO = JBehaviour.GetJBehaviour<JBehaviourExample>(go);
+            Log.Print($"jb1 == getJb1GO is {jb1 == getJb1GO}");
+
+            //获取某GameObject上全部挂着的JBehaviour
+            JBehaviourExample[] allJbsOnGO =
+                JBehaviour.GetJBehaviours<JBehaviourExample>(go);
+
+            var allJbsIds = from jb in allJbsOnGO select jb.InstanceID;
+
+            Log.Print($"Test go has {allJbsOnGO.Length} JBehaviours, " +
+                $"which are {string.Join(",", allJbsIds)}");
+
+            //删除JBehvaiour
+            JBehaviour.RemoveJBehaviour(jb1);
+```
 
 > 下一篇，[UI解决方案JUI教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
