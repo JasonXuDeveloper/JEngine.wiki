@@ -57,11 +57,11 @@
    using JEngine.Core;
    ```
 
-2. 用**AddComponent<T>**方法创建JUI
+2. 用**JUI.CreateOn(GameObject gameObject)**方法创建JUI
 
    ```c#
    //Here it is an example of adding JUI
-   JUI t = GameObject.Find("Canvas/AnyGameObject").AddComponent<JUI>();
+   JUI t = JUI.CreateOn(GameObject.Find("Canvas/AnyGameObject"));
    ```
 
 3. 可以对JUI的生命周期进行分配：
@@ -120,7 +120,7 @@
 1. 链式编程：
 
    ```c#
-   JUIText t = GameObject.Find("Canvas/Text").AddComponent<JUI>()
+   JUIText t = JUI.CreateOn(GameObject.Find("Canvas/Text"))
                    .onInit(t1 =>
                    {
                    
@@ -155,7 +155,7 @@
    
                int i = 10;
    
-               JUI t = GameObject.Find("Canvas/Text").AddComponent<JUI>()//给一个GameObject绑定JUI，该GameObject可以不包含任何UI控件
+               JUI t = JUI.CreateOn(GameObject.Find("Canvas/Text"))//给一个GameObject绑定JUI，该GameObject可以不包含任何UI控件
                    .onInit(t1 =>
                    {
                        var text = t1.Element<Text>();
@@ -272,7 +272,7 @@
    
                //In JUI it is easy to bind data with text
                int times2 = 0;
-               var JUI = b.AddComponent<JUI>()//Add JUI to an gameobject
+               var JUI = JUI.CreateOn(b)//Add JUI to an gameobject
                .Bind(Demo.Instance.data.b)//Bind data.b to this gameobject
                .onMessage(t1 =>//Tells JUI what to do when the binded data has updated
                {
