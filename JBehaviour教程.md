@@ -1,12 +1,14 @@
 ## JBehaviour
 
-> JEngine~~现已支持基于MonoBehaviour，却**更强大**的基类~~已经制作了比使用MonoBehaviour更优化性能的基类
+> JEngine~~现已支持基于MonoBehaviour，却**更强大**的基类~~已经制作了比使用MonoBehaviour更优化性能的基类，JBehaviour已经不基于MonoBehaviour了
 >
 > 为什么使用JBehaviour？
 >
 > - 更简单的周期处理
 > - 少量代码，更强功能，API丰富
 > - 以异步代替Update，节约开销
+> - 更可控的循环，可以调整循环模式和频率
+> - 对比热更内继承MonoBehaviour，更少GC，性能更强，执行更快
 
 <img src="https://s1.ax1x.com/2020/07/19/URW5mn.png" alt="JBehaviour" style="zoom:50%;" />
 
@@ -33,10 +35,10 @@
 
 3. **JBehaviour**有四个可overrdie方法
 
-   - Init => 当类被添加到GameObject
-   - Run => Init之后
-   - Loop => 频率循环事件
-   - End => 当脚本被销毁
+   - ```Init``` => 当类被添加到GameObject，可以参考```Awake```
+   - ```Run``` => Init之后，参考```Start```
+   - ```Loop``` => 频率循环事件，参考```Update```
+   - ```End``` => 当脚本被销毁，参考```OnDestory```
 
 4. Demo示例（包含90%以上的API使用）：
 
@@ -82,10 +84,10 @@
    
    ```
 
-5. 显而易见，在**Run**方法中，分配了**frame和frequency**数值，这两个数值影响**loop**方法。
+5. 显而易见，在**Run**方法中，分配了```frame```和```frequency```数值，这两个数值影响```loop```方法的频率。
 
-   - FrameMode: **bool**，如果为true，**帧循环**；反之，**毫秒循环** 
-   - Frequency: **int**，代表循环的**间隔时间**，代表毫秒或帧数
+   - ```FrameMode```: ```bool```，如果为true，**帧循环**；反之，**毫秒循环** ，默认为```true```
+   - ```Frequency```: ```int```，代表循环的**间隔时间**，代表毫秒或帧数，默认为```1```
 
 ### 其他接口
 
