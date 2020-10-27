@@ -28,6 +28,10 @@
 
 ![notice](https://s1.ax1x.com/2020/10/18/0jZToR.png)
 
+
+### 热更注意事项（By 清行）
+[点击阅读](https://github.com/JasonXuDeveloper/JEngine/wiki/热更注意事项)
+
 ### 中文文档：
 1. 入门教程
   * [开始使用](https://github.com/JasonXuDeveloper/JEngine/wiki/开始使用)
