@@ -69,8 +69,8 @@
   public GameObject Instantiate(Vector3 position, Quaternion rotation,Transform parent, string name = "")
   ```
 
-- ```c#
-  //释放
+- 释放
+  ```c#
   public void Dispose()
   ```
 
