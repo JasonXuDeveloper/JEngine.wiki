@@ -132,37 +132,37 @@ public JBehaviour Hide()
 ```
 
 ```c#
-  /// <summary>
-  /// Shows the UI gameObject
-  /// 显示UI对象
-  /// </summary>
-  public JBehaviour Show()
+/// <summary>
+/// Shows the UI gameObject
+/// 显示UI对象
+/// </summary>
+public JBehaviour Show()
 ```
 
 ```c#
-  /// <summary>
-  /// Pause the loop
-  /// 暂停循环
-  /// </summary>
-  public JBehaviour Pause()
+/// <summary>
+/// Pause the loop
+/// 暂停循环
+/// </summary>
+public JBehaviour Pause()
 ```
 
 ```c#
-  /// <summary>
-  /// Resume the loop
-  /// 恢复循环
-  /// </summary>
-  public JBehaviour Resume()
+/// <summary>
+/// Resume the loop
+/// 恢复循环
+/// </summary>
+public JBehaviour Resume()
 ```
 
 ```c#
-  /// <summary>
-  /// Activate the JBehaviour
-  /// 激活
-  /// </summary>
-  /// <returns></returns>
-  public JBehaviour Activate()
-  ```
+/// <summary>
+/// Activate the JBehaviour
+/// 激活
+/// </summary>
+/// <returns></returns>
+public JBehaviour Activate()
+```
 
 ### 实例化
 
