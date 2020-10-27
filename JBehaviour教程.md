@@ -195,4 +195,4 @@ Log.Print($"Test go has {allJbsOnGO.Length} JBehaviours, " +
 JBehaviour.RemoveJBehaviour(jb1);
 ```
 
-> 下一篇，[UI解决方案JUI教程](
+> 下一篇，[UI解决方案JUI教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
