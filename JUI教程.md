@@ -115,6 +115,8 @@
 
 5. **恭喜！成功使用** （记住第四步激活JUI）
 
+6. 删除，可以直接删GameObject，或使用JBehaviour的销毁方法：```JBehaviour.RemoveJBehaviour(jui);```
+
 ##### 扩展
 
 1. 链式编程：
