@@ -8,7 +8,7 @@
 
 - U3D工程.net环境： .net 4.x
 
-- 热更工程.net环境： .net 2.0 standard
+- 热更工程.net环境： .net 4.x
 
 - 开发系统：MacOS 10.15.5
 
