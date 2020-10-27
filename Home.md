@@ -19,7 +19,7 @@
 
 ### 中文文档：
 
-* [如何更新](https://github.com/JasonXuDeveloper/JEngine/wiki/如何更新)
+* [更新JEngine](https://github.com/JasonXuDeveloper/JEngine/wiki/如何更新)
 * [热更注意事项（By 清行）](https://github.com/JasonXuDeveloper/JEngine/wiki/热更注意事项)
 
 1. 入门教程
