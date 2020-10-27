@@ -99,6 +99,12 @@
 public float TotalTime = 0;
 
 /// <summary>
+/// Deltatime of loop
+/// 循环耗时
+/// </summary>
+public float LoopDeltaTime = 0;
+
+/// <summary>
 /// Loop counts
 /// 循环次数
 /// </summary>
