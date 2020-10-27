@@ -14,19 +14,7 @@
 
   > 100%支持Windows
 
-### 如何更新
-> 更新的方法有2种，建议第一种
-#### 方法一
-  - 双击使用项目目录/Packages/Core.unitypackage，导入Unity内资源
-    > v0.5.5开始，JEngine完成了代码热更底层和业务层分离，这代表了您可以将自己项目中的适配器、注册委托、JSON转换注册、热更加载后事件等，写入Scripts/Helpers目录中的不同文件。这代表了您可以放心导入该整合包，可以放心替换Init.cs和InitILrt.cs，因为您自己的逻辑已被分离，您只需要确保，导入该整合包的时候，如果您的项目已有Scripts/Helper目录，请勿覆盖导入
-  - 覆盖更新UnityProject/HotUpdateScripts/JEngine和UnityProject/HotUpdateScripts/Examples目录
-#### 方法二 
-  - 覆盖更新UnityProject/Assets/Dependencies，UnityProject/Assets/Scripts/Init.cs，UnityProject/Assets/Scripts/InitILrt.cs，Init场景，手动对比HotUpdateResources的差异
-  - 覆盖更新UnityProject/HotUpdateScripts/JEngine和UnityProject/HotUpdateScripts/Examples目录
 
-> 注意，覆盖更新热更工程后，需要重新添加JEngine目录的文件至解决方案
-
-![notice](https://s1.ax1x.com/2020/10/18/0jZToR.png)
 
 
 ### 中文文档：
