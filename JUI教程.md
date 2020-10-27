@@ -8,6 +8,7 @@
 > - 数据绑定
 > - 循环更新
 > - 精简强大
+> - 基类使用JBehaviour，低GC高性能
 
 <img src="https://s1.ax1x.com/2020/07/19/URWIwq.png" alt="JUI" style="zoom:50%;" />
 
