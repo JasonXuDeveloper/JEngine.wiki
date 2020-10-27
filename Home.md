@@ -67,6 +67,7 @@
 - 默默的奶爸（赞助+宣传推广）
 - 马三（赞助）
 - L-Fone（赞助）
+- 清行（文档）
 
 
 <br><br>
@@ -94,3 +95,4 @@ Welcome to the JEngine wiki!
 - 默默的奶爸 (Sponsorship + Promote)
 - 马三 (Sponsorship)
 - L-Fone (Sponsorship)
+- 清行（Documents）
