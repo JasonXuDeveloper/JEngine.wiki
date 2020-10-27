@@ -18,6 +18,10 @@
 
 
 ### 中文文档：
+
+* [如何更新](https://github.com/JasonXuDeveloper/JEngine/wiki/如何更新)
+* [热更注意事项（By 清行）](https://github.com/JasonXuDeveloper/JEngine/wiki/热更注意事项)
+
 1. 入门教程
   * [开始使用](https://github.com/JasonXuDeveloper/JEngine/wiki/开始使用)
   * [目录结构](https://github.com/JasonXuDeveloper/JEngine/wiki/目录结构)
@@ -26,7 +30,6 @@
   * [开发模式](https://github.com/JasonXuDeveloper/JEngine/wiki/开发模式)
   * [温馨提示](https://github.com/JasonXuDeveloper/JEngine/wiki/温馨提示)
   * [常见问题](https://github.com/JasonXuDeveloper/JEngine/wiki/常见问题)
-  * [热更注意事项（By 清行）](https://github.com/JasonXuDeveloper/JEngine/wiki/热更注意事项)
   * [ILRuntime文档](https://ourpalm.github.io/ILRuntime/public/v1/guide/tutorial.html)
 2. 框架功能
   * [基类JBehaviour教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JBehaviour教程)
