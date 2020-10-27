@@ -68,7 +68,7 @@ Welcome to the JEngine wiki!
 
 - Debuging Unity Engine Version: 2019.3.13f1 (Please use at least this version)
 
-- .net Environment: .4.x
+- .net Environment: .net 4.x
 
 - Operating System: MacOS 10.15.5
 
