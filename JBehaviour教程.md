@@ -97,49 +97,65 @@
 /// 该JBehaviour运行总时长
 /// </summary>
 public float TotalTime = 0;
+```
 
+```c#
 /// <summary>
 /// Deltatime of loop
 /// 循环耗时
 /// </summary>
 public float LoopDeltaTime = 0;
+```
 
+```c#
 /// <summary>
 /// Loop counts
 /// 循环次数
 /// </summary>
 public long LoopCounts = 0;
+```
 
+```c#
 /// <summary>
 /// Time scale
 /// 时间倍速
 /// </summary>
 public float TimeScale = 1;
+```
 
+```c#
 /// <summary>
 /// Hides the UI gameObject
 /// 隐藏UI对象
 /// </summary>
 public JBehaviour Hide()
+```
 
+```c#
   /// <summary>
   /// Shows the UI gameObject
   /// 显示UI对象
   /// </summary>
   public JBehaviour Show()
+```
 
+```c#
   /// <summary>
   /// Pause the loop
   /// 暂停循环
   /// </summary>
   public JBehaviour Pause()
+```
 
+```c#
   /// <summary>
   /// Resume the loop
   /// 恢复循环
   /// </summary>
   public JBehaviour Resume()
+```
 
+```c#
   /// <summary>
   /// Activate the JBehaviour
   /// 激活
