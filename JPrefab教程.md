@@ -51,11 +51,24 @@
 - 生成预制体
   ```c#
   public GameObject Instantiate(string name = "")
+  ```
+
+  ```c#
   public GameObject Instantiate(Transform parent, string name = "")
+  ```
+
+  ```c#
   public GameObject Instantiate(Transform parent, bool instantiateInWorldSpace, string name = "")
+  ```
+
+  ```c#
   public GameObject Instantiate(Vector3 position, Quaternion rotation, string name = "")
+  ```
+
+  ```c#
   public GameObject Instantiate(Vector3 position, Quaternion rotation,Transform parent, string name = "")
   ```
+
 - ```c#
   //释放
   public void Dispose()
