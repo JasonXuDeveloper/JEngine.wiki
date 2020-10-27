@@ -141,7 +141,7 @@
 
 2. Demo示例（包含90%的API使用）：
 
-   - Countdown example using JUI loop mode
+   - 使用循环来实现倒计时
 
    ```c#
    public class Example
@@ -191,7 +191,7 @@
        }
    ```
 
-   - Data binding example
+   - 数据绑定
 
    ```c#
     [Serializable]
@@ -290,12 +290,13 @@
 
    
 
-3. 控制循环频率*(如果你想要UI循环更新的话)*
+3. 控制循环频率 *(如果你想要UI循环更新的话)*
 
    **JUI**继承自**JUIBehaviour**，可以控制循环模式和频率。
 
-   - **FrameMode**: **bool**，如果为true，帧循环；反之，毫秒循环
-   - **Frequency**: **int**，代表循环的间隔时间，代表毫秒或帧数
+   - ```FrameMode```: ```bool```，如果为true，**帧循环**；反之，**毫秒循环** ，默认为```true```
+   - ```Frequency```: ```int```，代表循环的**间隔时间**，代表毫秒或帧数，默认为```1```
+
 
 4. 如何绑定数据到JUI
 
