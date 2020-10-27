@@ -304,7 +304,7 @@
    void MyJUIExample()
    {
      MyData data;//Create a data
-     JUI jui = GameObject.Find("Canvas/MyUIElement").AddComponent<JUI>()//Add JUI to an UI element
+     JUI jui = JUI.CreateOn(GameObject.Find("Canvas/MyUIElement"))//Add JUI to an UI element
        .Bind(data.b)//Bind a data
        .onMessage(t=>		//Tell what to do when data has changed
        {
@@ -317,7 +317,7 @@
 5. 如何获得JUI组件上的其他UI组件
 
    ```c#
-   JUI jui = GameObject.Find("Canvas/MyUIElement").AddComponent<JUI>();//Add JUI to an UI element
+   JUI jui = JUI.CreateOn(GameObject.Find("Canvas/MyUIElement"));//Add JUI to an UI element
    Button btn = jui.Element<Button>();//It is a generic method to get an UI element
    //If you dont have this component on the element, JUI will automatically add one
    ```
