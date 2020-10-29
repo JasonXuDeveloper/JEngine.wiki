@@ -169,7 +169,7 @@ public JBehaviour Activate()
   - 创建实例（3种方法）
     1. 直接在编辑器内使用ClassBind挂载脚本[参考这里](https://github.com/JasonXuDeveloper/JEngine/wiki/代码绑定)
     2. 使用JBehaviour的创造方法```JBehaviour.CreateOn<T>(GameObject gameObject, bool activeAfter = true) where T : JBehaviour```
-    3. 直接```new()```，这个极度不建议，因为new出来的不会在编辑器上显示，没办法可视化管理
+    3. 直接```new()```，会创建以唯一实例ID命名的GameObject，并挂上该JBehaviour
   - 获取实例
     1. 获取单个实例```T GetJBehaviour<T>(GameObject gameObject) where T : JBehaviour```
     2. 获取单个实例```T GetJBehaviour<T>(string instanceID) where T : JBehaviour```
