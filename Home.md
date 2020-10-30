@@ -57,7 +57,7 @@
 - 马三（赞助）
 - L-Fone（赞助）
 - 清行（文档）
-
+- 阿飞（赞助）
 
 <br><br>
 
@@ -85,3 +85,4 @@ Welcome to the JEngine wiki!
 - 马三 (Sponsorship)
 - L-Fone (Sponsorship)
 - 清行（Documents）
+- 阿飞（Sponsorship)
