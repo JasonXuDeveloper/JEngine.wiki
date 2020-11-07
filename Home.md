@@ -21,6 +21,7 @@
 
 * [更新JEngine](https://github.com/JasonXuDeveloper/JEngine/wiki/如何更新)
 * [热更注意事项（By 清行）](https://github.com/JasonXuDeveloper/JEngine/wiki/热更注意事项)
+* [接入DoTween教程（By L-Fone）](https://github.com/JasonXuDeveloper/JEngine/wiki/接入DoTween教程)
 
 1. 入门教程
   * [开始使用](https://github.com/JasonXuDeveloper/JEngine/wiki/开始使用)
