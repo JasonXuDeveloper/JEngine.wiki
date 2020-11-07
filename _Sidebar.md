@@ -2,6 +2,7 @@
 * [wiki首页](https://github.com/JasonXuDeveloper/JEngine/wiki)
 * [热更须知](https://github.com/JasonXuDeveloper/JEngine/wiki/热更注意事项)
 * [更新JEngine](https://github.com/JasonXuDeveloper/JEngine/wiki/如何更新)
+* [接入DoTween教程](https://github.com/JasonXuDeveloper/JEngine/wiki/接入DoTween教程)
 #### 入门教程
 * [开始使用](https://github.com/JasonXuDeveloper/JEngine/wiki/开始使用)
 * [目录结构](https://github.com/JasonXuDeveloper/JEngine/wiki/目录结构)
