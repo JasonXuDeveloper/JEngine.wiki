@@ -25,7 +25,7 @@
 * [Proto转CS生成](https://github.com/JasonXuDeveloper/JEngine/wiki/Proto转CS生成)
 #### UI框架```JEngine.UI```
 * [UI框架教程](https://github.com/JasonXuDeveloper/JEngine/wiki/UI框架)
-* [UI周期及数据绑定解决方案教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
+* [UI周期及数据绑定教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
 * [可绑定数据教程](https://github.com/JasonXuDeveloper/JEngine/wiki/可绑定数据)
 #### 额外插件
 * [Redis可视化管理使用教程](https://github.com/JasonXuDeveloper/Unity-GUI-Redis)
