@@ -43,11 +43,11 @@
   * 对象池教程（还在写）
   * [ILRuntime适配器生成](https://github.com/JasonXuDeveloper/JEngine/wiki/ILRuntime适配器生成)
   * [Proto转CS生成](https://github.com/JasonXuDeveloper/JEngine/wiki/Proto转CS生成)
-4. UI框架```JEngine.UI```
+3. UI框架```JEngine.UI```
   * [UI框架教程](https://github.com/JasonXuDeveloper/JEngine/wiki/UI框架)
   * [UI周期及数据绑定教程](https://github.com/JasonXuDeveloper/JEngine/wiki/JUI教程)
   * [可绑定数据教程](https://github.com/JasonXuDeveloper/JEngine/wiki/可绑定数据)
-3. 额外插件
+4. 额外插件
   * **Redis可视化管理**，在根目录/Packages/UnityPlugins/Redis.unitypackage
   * [Redis可视化管理使用教程](https://github.com/JasonXuDeveloper/Unity-GUI-Redis)
 
