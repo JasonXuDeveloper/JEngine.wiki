@@ -1,4 +1,4 @@
-### JEngine如何接入DoTween
+### JEngine如何接入DoTween（By L-Fone）
 
 > 前言：因DoTween插件的广泛使用，应部分JEngine用户要求，特写本篇教程教大家如何接入DoTween，如有不正确之处，还请留言指正。本人邮箱：275757115@qq.com
 
