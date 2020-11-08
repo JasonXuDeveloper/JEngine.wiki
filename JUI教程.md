@@ -55,7 +55,7 @@
 1. 在您的热更工程里，引入以下命名空间
 
    ```c#
-   using JEngine.Core;
+   using JEngine.UI;
    ```
 
 2. 用```JUI.CreateOn(GameObject gameObject)```方法创建JUI
