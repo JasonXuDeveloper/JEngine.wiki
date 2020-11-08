@@ -18,7 +18,7 @@ using JEngine.UI.ResKit;//ResMgr在这个命名空间（一般不需要使用）
 
 1. 参考[APanelBase 面板基类](#APanelBase 面板基类)写一个View界面
 
-2. 制作UI界面，以```Prefab```并保存在```HotUpdateResources/Prefabs```里面
+2. 制作UI界面，以```Prefab```保存在```HotUpdateResources/Prefabs```里面
 
 3. 定义Prefab路径
 
