@@ -4,10 +4,10 @@
 
 ## 如何使用
 
-1. 在Unity顶部，选择JEngine/ILRuntime/Adapter Generator
+1. 在Unity顶部，选择JEngine/ILRuntime/Generator/Cross Bind Adapter
 
 2. 会弹出面板，输入想给适配器分配的命名空间，所在程序名，需要生成适配器的类名
-  ![img](https://s1.ax1x.com/2020/09/08/wQsadK.png)
+  ![img](https://s1.ax1x.com/2020/11/10/Bqvmo6.png)
 
 3. 点击生成，会自动创建
 
