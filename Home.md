@@ -4,7 +4,6 @@
 
 <br><br>
 
-## Welcome
 Welcome to the JEngine wiki!
 
-Document Website: [https://xgamedev.net/](https://xgamedev.net/)
+Documentation Website: [https://xgamedev.net/](https://xgamedev.net/)
